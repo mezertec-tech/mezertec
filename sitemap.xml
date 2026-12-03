@@ -2,352 +2,377 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.mezertec.co.kr/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/"/>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.mezertec.co.kr/en/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/"/>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.mezertec.co.kr/croma.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/croma.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/croma.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/croma.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/croma.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/croma.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/glory.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/glory.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/glory.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/glory.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/glory.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/glory.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/global.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/global.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/global-lite.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global-lite.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global-lite.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/global-lite.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global-lite.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global-lite.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/global-gold.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global-gold.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global-gold.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/global-gold.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global-gold.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global-gold.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/visius.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/visius.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/visius.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/visius.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/visius.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/visius.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/flash.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/flash.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/flash.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/flash.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/flash.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/flash.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/viewmax-l.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/viewmax-l.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/viewmax-l.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/viewmax-l.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/viewmax-l.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/viewmax-l.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/optiv-classic.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/optiv-classic.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/optiv-classic.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/optiv-classic.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/optiv-classic.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/optiv-classic.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/optiv-ms.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/optiv-ms.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/optiv-ms.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/optiv-ms.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/optiv-ms.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/optiv-ms.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/pc-dmis.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/pc-dmis.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/pc-dmis.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/pc-dmis.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/pc-dmis.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/pc-dmis.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/rationaldmis.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/rationaldmis.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/rationaldmis.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/rationaldmis.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/rationaldmis.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/rationaldmis.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/pc-dmis-vision.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/pc-dmis-vision.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/pc-dmis-vision.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/pc-dmis-vision.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/pc-dmis-vision.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/pc-dmis-vision.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/metus.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/metus.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/metus.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/metus.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/metus.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/metus.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/ph10-plus.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/ph10-plus.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/ph10-plus.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/ph10-plus.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/ph10-plus.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/ph10-plus.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/mh20i.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/mh20i.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/mh20i.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/mh20i.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/mh20i.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/mh20i.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/touch-probe.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/touch-probe.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/touch-probe.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/touch-probe.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/touch-probe.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/touch-probe.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/scanning-probe.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/scanning-probe.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/scanning-probe.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/scanning-probe.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/scanning-probe.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/scanning-probe.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/change-rack.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/change-rack.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/change-rack.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/change-rack.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/change-rack.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/change-rack.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/stylus.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/stylus.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/stylus.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/stylus.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/stylus.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/stylus.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/rbe-upgrade.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/rbe-upgrade.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/rbe-upgrade.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/rbe-upgrade.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/rbe-upgrade.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/rbe-upgrade.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/retrofit.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/retrofit.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/retrofit.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/retrofit.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/retrofit.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/retrofit.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/used-cmm.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/used-cmm.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/used-cmm.html"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.mezertec.co.kr/en/used-cmm.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/used-cmm.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/used-cmm.html"/>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.mezertec.co.kr/about.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/about.html"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.mezertec.co.kr/en/about.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/about.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/change-rack.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/change-rack.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/change-rack.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/change-rack.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/change-rack.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/change-rack.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/cmm-software.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/cmm-touch.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/cmm-vision.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/croma.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/croma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/croma.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/croma.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/croma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/croma.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/flash.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/flash.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/flash.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/flash.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/flash.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/flash.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/global-gold.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global-gold.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global-gold.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/global-gold.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global-gold.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global-gold.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/global-lite.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global-lite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global-lite.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/global-lite.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global-lite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global-lite.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/global.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/global.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/global.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/global.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/glory.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/glory.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/glory.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/glory.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/glory.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/glory.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/metus.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/metus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/metus.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/metus.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/metus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/metus.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/mh20i.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/mh20i.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/mh20i.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/mh20i.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/mh20i.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/mh20i.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/optiv-classic.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/optiv-classic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/optiv-classic.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/optiv-classic.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/optiv-classic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/optiv-classic.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/optiv-ms.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/optiv-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/optiv-ms.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/optiv-ms.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/optiv-ms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/optiv-ms.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/pc-dmis-vision.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/pc-dmis-vision.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/pc-dmis-vision.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/pc-dmis-vision.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/pc-dmis-vision.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/pc-dmis-vision.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/pc-dmis.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/pc-dmis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/pc-dmis.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/pc-dmis.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/pc-dmis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/pc-dmis.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/ph10-plus.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/ph10-plus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/ph10-plus.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/ph10-plus.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/ph10-plus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/ph10-plus.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/probe-heads.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/probes.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/rationaldmis.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/rationaldmis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/rationaldmis.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/rationaldmis.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/rationaldmis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/rationaldmis.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/rbe-upgrade.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/rbe-upgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/rbe-upgrade.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/rbe-upgrade.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/rbe-upgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/rbe-upgrade.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/retrofit.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/retrofit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/retrofit.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/retrofit.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/retrofit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/retrofit.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/scanning-probe.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/scanning-probe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/scanning-probe.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/scanning-probe.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/scanning-probe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/scanning-probe.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/stylus.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/stylus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/stylus.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/stylus.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/stylus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/stylus.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/touch-probe.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/touch-probe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/touch-probe.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/touch-probe.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/touch-probe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/touch-probe.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/used-cmm.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/used-cmm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/used-cmm.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/used-cmm.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/used-cmm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/used-cmm.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/viewmax-l.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/viewmax-l.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/viewmax-l.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/viewmax-l.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/viewmax-l.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/viewmax-l.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/visius.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/visius.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/visius.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mezertec.co.kr/en/visius.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.mezertec.co.kr/visius.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mezertec.co.kr/en/visius.html"/>
     <priority>0.6</priority>
   </url>
 </urlset>
