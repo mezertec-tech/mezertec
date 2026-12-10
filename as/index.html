@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MEZERTEC 서비스 센터</title>
+<meta name="robots" content="noindex">
+<!-- mezertec.co.kr/as → 서비스 센터(구글 웹 앱)로 넘겨줌. ?go=as|edu|remote|find 는 그대로 전달 -->
+<meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbwQ6I6Gq77rjlJ6E8NHVMmTzXQDbvcNLN8TtKerW7uVTNodqqUWgUu4MtKG_U1CK4kF/exec">
+<script>
+(function () {
+  var base = "https://script.google.com/macros/s/AKfycbwQ6I6Gq77rjlJ6E8NHVMmTzXQDbvcNLN8TtKerW7uVTNodqqUWgUu4MtKG_U1CK4kF/exec";
+  var m = /[?&]go=(as|edu|remote|find)(&|$)/.exec(location.search);
+  location.replace(base + (m ? "?go=" + m[1] : ""));
+})();
+</script>
+<style>body{font-family:system-ui,"Malgun Gothic",sans-serif;display:grid;place-items:center;min-height:90vh;margin:0;color:#333}a{color:#a50a1e;font-weight:700}</style>
+</head>
+<body>
+<p>서비스 센터로 이동하는 중입니다… <a href="https://script.google.com/macros/s/AKfycbwQ6I6Gq77rjlJ6E8NHVMmTzXQDbvcNLN8TtKerW7uVTNodqqUWgUu4MtKG_U1CK4kF/exec">바로 가기</a></p>
+</body>
+</html>
